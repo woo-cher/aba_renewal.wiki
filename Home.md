@@ -6,7 +6,7 @@ Welcome to the aba-renewal wiki!
 
 - [Database Layer Access](Database-Layer-Access)
 
-- View 처리
+- [View 처리](View 처리)
 
 - User 권한 및 역할
 
