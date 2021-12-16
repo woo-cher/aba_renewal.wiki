@@ -1,13 +1,17 @@
 Welcome to the aba-renewal wiki!
 
-1. Database Layer Access
 
-2. View 처리
 
-3. User 권한 및 역할
+## 목차
 
-4. Domain Type
+- Database Layer Access
 
-5. 서버 유효성 검사
+- View 처리
 
-6. Validation
+- User 권한 및 역할
+
+- Domain Type
+
+- 서버 유효성 검사
+
+- Validation
