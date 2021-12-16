@@ -14,4 +14,4 @@ Welcome to the aba-renewal wiki!
 
 - [서버 유효성 검사](서버-유효성-검사)
 
-- [Validation](Validation)
+- [Validation](Domain-Validation)
