@@ -1,5 +1,3 @@
-# View 처리
-
 ### :heavy_check_mark: jsp 관련 설정
 
  - 클라이언트에게 제공할 View 를 .jsp 로 제공하기 위한 사전 설정
