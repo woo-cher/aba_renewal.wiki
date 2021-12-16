@@ -4,7 +4,7 @@ Welcome to the aba-renewal wiki!
 
 ## 목차
 
-- [Database Layer Access]("Database-Layer-Access")
+- [Database Layer Access](Database-Layer-Access)
 
 - View 처리
 
