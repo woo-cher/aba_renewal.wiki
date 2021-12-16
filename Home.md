@@ -10,8 +10,8 @@ Welcome to the aba-renewal wiki!
 
 - [User 권한](사용자-권한-및-역할에-따른-페이지-접근-처리)
 
-- Domain Type
+- [Domain Type](Domain-Type-분류)
 
-- 서버 유효성 검사
+- [서버 유효성 검사](서버-유효성-검사)
 
-- Validation
+- [Validation](Validation)
