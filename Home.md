@@ -8,7 +8,7 @@ Welcome to the aba-renewal wiki!
 
 - [View 처리](View-처리)
 
-- [API & Ajax Call] (REST-API-및-호출)
+- [API & Ajax Call](REST-API-및-호출)
 
 - [User 권한](사용자-권한-및-역할에-따른-페이지-접근-처리)
 
