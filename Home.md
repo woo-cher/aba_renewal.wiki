@@ -6,7 +6,7 @@ Welcome to the aba-renewal wiki!
 
 - [지도와 필터링](지도와-필터링)
 
-- [지도 로직을 개선하기 위한 과정]()
+- [지도 로직을 개선하기 위한 과정](지도-로직을-개선하기-위한-과정)
 
 - [Database Layer Access](Database-Layer-Access)
 
