@@ -1,7 +1,3 @@
-Welcome to the aba-renewal wiki!
-
-
-
 ## 목차
 
 - [지도와 필터링](지도와-필터링)
